@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#09090B"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TOP HEADER + LOOP STATUS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ORB AI AGENT"
+                    android:textColor="#F4F4F5"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvGreeting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="नमस्ते भाई! आपका 24×7 एजेंट तैयार है।"
+                    android:textColor="#A1A1AA"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvLoopBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="6dp"
+                android:text="● READY"
+                android:textColor="#10B981"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- LOOP PIPELINE INDICATOR -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/stepPlan"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="01 PLAN"
+                android:textColor="#3B82F6"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/stepExec"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="02 ACTION"
+                android:textColor="#71717A"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/stepVerify"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="03 SPEAK"
+                android:textColor="#71717A"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- ASK AGENT CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <EditText
+                android:id="@+id/etCommand"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#09090B"
+                android:hint="बोलो या लिखो: 'YouTube पर गाना चलाओ', 'स्क्रीन देखो', 'कॉल लगाओ'..."
+                android:minHeight="68dp"
+                android:padding="12dp"
+                android:textColor="#F4F4F5"
+                android:textColorHint="#71717A"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnVoiceMic"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#2563EB"
+                    android:text="🎙️ बोलें"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnRunCommand"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#10B981"
+                    android:text="⚡ चलाएँ"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnAnalyzeScreenNow"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#27272A"
+                android:text="👁️ स्क्रीन देखें व सलाह दें (Live Copilot)"
+                android:textColor="#E4E4E7"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- AGENT RESPONSE LOG -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ACTIVITY &amp; REPLY"
+                android:textColor="#71717A"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvResponse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="स्वागत है भाई! पहले नीचे 🔐 Vault में अपनी NVIDIA Master Key सेव करें और परमिशन On करें।"
+                android:textColor="#E4E4E7"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- SYSTEM CONNECTIONS & 24/7 ORB -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="SYSTEM CONNECTIONS (1-TAP)"
+                android:textColor="#71717A"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnPermAccessibility"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:backgroundTint="#1F2937"
+                android:text="Screen &amp; Touch Control (Accessibility)"
+                android:textColor="#F4F4F5"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnPermOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="#1F2937"
+                android:text="24×7 Floating Orb (Overlay)"
+                android:textColor="#F4F4F5"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnPermRuntime"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:layout_marginTop="6dp"
+                android:backgroundTint="#1F2937"
+                android:text="Mic + Call + Contacts + Battery"
+                android:textColor="#F4F4F5"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnToggle24x7"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#7C3AED"
+                android:text="🟢 24×7 Floating Orb चालू करें"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- ENCRYPTED VAULT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="🔐 ENCRYPTED KEY VAULT (AES-256)"
+                android:textColor="#71717A"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etUserName"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="#09090B"
+                android:hint="आपका नाम (स्वागत के लिए)"
+                android:paddingHorizontal="10dp"
+                android:textColor="#F4F4F5"
+                android:textColorHint="#71717A"
+                android:textSize="12sp" />
+
+            <EditText
+                android:id="@+id/etNvidiaKey"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="#09090B"
+                android:hint="NVIDIA Master API Key (nvapi-...)"
+                android:inputType="textPassword"
+                android:paddingHorizontal="10dp"
+                android:textColor="#F4F4F5"
+                android:textColorHint="#71717A"
+                android:textSize="12sp" />
+
+            <Spinner
+                android:id="@+id/spNvidiaModel"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="#09090B"
+                android:paddingHorizontal="8dp" />
+
+            <EditText
+                android:id="@+id/etGeminiKey"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="#09090B"
+                android:hint="Gemini API Key (Optional Vision Backup)"
+                android:inputType="textPassword"
+                android:paddingHorizontal="10dp"
+                android:textColor="#F4F4F5"
+                android:textColorHint="#71717A"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnSaveVault"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#2563EB"
+                android:text="🔒 सुरक्षित सेव करें"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

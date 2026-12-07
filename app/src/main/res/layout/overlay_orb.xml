@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+
+    <LinearLayout
+        android:id="@+id/orbContainer"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:background="@drawable/bg_orb"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:elevation="10dp">
+
+        <TextView
+            android:id="@+id/orbLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AI"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Orb AI Agent</string>
+    <string name="accessibility_desc">Orb AI एजेंट को आपके कहने पर ऐप्स खोलने, बटन दबाने और स्क्रीन पढ़कर सलाह देने की अनुमति देता है (बैंकिंग/UPI स्क्रीन पर ऑटो-पॉज़ रहता है)।</string>
+</resources>

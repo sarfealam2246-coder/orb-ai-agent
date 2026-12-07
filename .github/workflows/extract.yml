@@ -13,8 +13,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip Project
         run: |
-          unzip -o orb-ai-agent-v2-complete.zip
-          rm -f orb-ai-agent-v2-complete.zip
+          unzip -o "*.zip"
+          rm -f *.zip
           git config user.name "Orb Bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
